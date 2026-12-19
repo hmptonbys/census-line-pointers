@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this method or code, please cite the paper."
+title: "Record numbers as line pointers in Ancestry and FamilySearch census indexes"
+authors:
+  - family-names: Corva
+    given-names: Michael
+doi: 10.5281/zenodo.25430856
+date-released: 2026-12-19
+url: "https://github.com/hmptonbys/census-line-pointers"
+license: AGPL-3.0
