@@ -1,6 +1,6 @@
 # Record numbers as line pointers
 
-Tools for the method described in Michael Corva, *Record numbers as line pointers in Ancestry and FamilySearch census indexes* (working paper, version 1, December 2026). DOI: [added after Zenodo release]
+Tools for the method described in Michael Corva, *Record numbers as line pointers in Ancestry and FamilySearch census indexes* (working paper, version 1, December 2026). DOI: DOI: [10.5281/zenodo.25430856](https://doi.org/10.5281/zenodo.25430856)
 
 **The rule.** In page-based Ancestry indexes, record numbers run down the page, one per line of ink:
 
