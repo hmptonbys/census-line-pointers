@@ -1,0 +1,11 @@
+# Family trees and audit output: private, may contain living people
+*.ged
+*.GED
+out/
+*.csv
+*.sqlite
+
+# Python
+__pycache__/
+*.pyc
+.venv/
